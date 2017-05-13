@@ -18,9 +18,9 @@ dir /x
 ```
 
 * There are five columns followed by a log of the current memory space of the directory  
-|Date|Time|Type|Hash|Name|  
-|----|----|----|----|----|  
-|11/29/2017|4:20 AM|<DIR>|EXAMPLE~1|Example of deleting folders|   
+| Date | Time | Type | Hash | Name |  
+| ---- | ---- | ---- | ---- | ---- |  
+| 11/29/2017 | 4:20 AM | <DIR> | EXAMPLE~1 | Example of deleting folders |   
 
 * Proceed to remove that directory with some tags and the hash index
 ```
