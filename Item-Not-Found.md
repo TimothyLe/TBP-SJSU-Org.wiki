@@ -21,7 +21,7 @@ dir /x
 
 | Date | Time | Type | Hash | Name |
 | ---- | ---- | ---- | ---- | ---- |
-| 11/29/2017 | 4:20 AM | *<DIR>* | EXAMPLE~1 | Example of deleting folders |
+| 11/29/2017 | 4:20 AM | < DIR > | EXAMPLE~1 | Example of deleting folders |
 
 * Proceed to remove that directory with some tags and the hash index
 ```
